@@ -1,0 +1,6 @@
+# 금리공감 옛 주소입니다. 새 주소: https://www.geumrigonggam.co.kr
+# 이 주소의 페이지는 모두 같은 경로의 새 주소로 넘어갑니다.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.geumrigonggam.co.kr/sitemap.xml
